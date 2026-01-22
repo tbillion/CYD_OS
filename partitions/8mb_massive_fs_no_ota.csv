@@ -1,0 +1,8 @@
+# 8MB Flash - Massive LittleFS, No OTA
+# Best for: data logger, asset-heavy applications
+# App: 1x 2.0MB | LittleFS: 5.8MB | NVS: 24KB
+#
+# Name,   Type, SubType, Offset,  Size,     Flags
+nvs,     data, nvs,     0x9000,  0x5000,   
+app0,    app,  factory, 0xe000,  0x230000, 
+spiffs,  data, spiffs,  0x23e000, 0x5c2000, 

@@ -1,0 +1,8 @@
+# 4MB Flash - Huge App, No OTA
+# Best for: maximum LVGL binary size without OTA overhead
+# App: 1x 3.1MB | LittleFS: 800KB | NVS: 24KB
+#
+# Name,   Type, SubType, Offset,  Size,     Flags
+nvs,     data, nvs,     0x9000,  0x5000,   
+app0,    app,  factory, 0xe000,  0x330000, 
+spiffs,  data, spiffs,  0x33e000, 0xc2000,  

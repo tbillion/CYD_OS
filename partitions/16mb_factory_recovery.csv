@@ -1,0 +1,11 @@
+# 16MB Flash - Factory Recovery Configuration
+# Best for: production units with factory reset safety net
+# Factory: 3.0MB | OTA slots: 2x 3.0MB | LittleFS: 6.0MB | NVS: 24KB
+#
+# Name,   Type, SubType, Offset,  Size,     Flags
+nvs,     data, nvs,     0x9000,  0x5000,   
+otadata, data, ota,     0xe000,  0x2000,   
+factory, app,  factory, 0x10000, 0x400000, 
+ota_0,   app,  ota_0,   0x410000, 0x400000, 
+ota_1,   app,  ota_1,   0x810000, 0x400000, 
+spiffs,  data, spiffs,  0xc10000, 0x3f0000, 
